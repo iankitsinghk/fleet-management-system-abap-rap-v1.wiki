@@ -86,6 +86,7 @@ define table zaks_vehicle {
   created_by        : syuname;
 }
 
+```
 ---
 
 👉 Next: [🗄️ Database Tables](https://github.com/iankitsinghk/fleet-management-system-abap-rap-v1/wiki/Database-Tables)
