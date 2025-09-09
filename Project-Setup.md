@@ -8,7 +8,7 @@
 
 📖 **Optional Resource**:  
 If you are new to connecting **Eclipse ADT with GitHub**, check this step-by-step guide:  
-👉 [Eclipse - GitHub Connection](../blob/main/Eclipse%20-%20Github%20Connection%20(ankitsinghk).pdf)  
+👉 [Eclipse - GitHub Connection](https://github.com/iankitsinghk/connecting-eclipse-adt-to-github-repository)  
 
 ### Steps
 1. Clone or download the repo.  
