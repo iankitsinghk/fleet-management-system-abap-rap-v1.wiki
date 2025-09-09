@@ -142,3 +142,7 @@ define table zaks_maintenance {
 - **ZAKS_MAINTENANCE** → Maintenance and servicing records
 
 Together, these tables form the **data backbone** of the Fleet Management System.
+
+---
+
+👉 Next: [🛠️ Utility Classes (Data Initialization)](https://github.com/iankitsinghk/fleet-management-system-abap-rap-v1/wiki/Utility-Classes)
