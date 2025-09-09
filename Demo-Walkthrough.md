@@ -102,3 +102,7 @@ With this walkthrough:
 - Verified CRUD operations using the **Managed RAP BO** approach.  
 
 This validates that the **RAP model, annotations, and service exposure** are working as expected.  
+
+---
+
+👉 Next: [🚀 Planned Enhancements](https://github.com/iankitsinghk/fleet-management-system-abap-rap-v1/wiki/Planned-Enhancements)
