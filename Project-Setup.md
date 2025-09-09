@@ -69,7 +69,9 @@ src/
 ```
 ---
 
-[🏠 Home](https://github.com/iankitsinghk/fleet-management-system-abap-rap-v1/wiki/Home)  
-➡️ Start with: [🧩 Domains & Data Elements](https://github.com/iankitsinghk/fleet-management-system-abap-rap-v1/wiki/Domains-&-Data-Elements)
+### 🔗 Quick Navigation
+
+- [🏠 Home](https://github.com/iankitsinghk/fleet-management-system-abap-rap-v1/wiki/Home) → Overview of the project  
+- [🧩 Domains & Data Elements](https://github.com/iankitsinghk/fleet-management-system-abap-rap-v1/wiki/Domains-&-Data-Elements) → First step of the implementation  
 
 ---
