@@ -104,3 +104,7 @@ src/
 ---
 
 *This utility is essential for quick onboarding, demos, and test resets. It ensures your Fleet Management System always has meaningful data to work with!*
+
+---
+
+👉 Next: [📊 CDS Views](https://github.com/iankitsinghk/fleet-management-system-abap-rap-v1/wiki/CDS-Views)
