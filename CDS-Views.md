@@ -210,3 +210,7 @@ The CDS layer in the Fleet Management System provides:
 - RAP-ready interface views for seamless integration with application services
 
 This structured approach enables clean data modeling, extensibility, and direct exposure for Fiori/UI consumption.
+
+---
+
+👉 Next: [📐 Projection Layer](https://github.com/iankitsinghk/fleet-management-system-abap-rap-v1/wiki/Projection-Layer)
