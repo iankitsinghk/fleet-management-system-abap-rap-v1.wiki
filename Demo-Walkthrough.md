@@ -12,7 +12,7 @@ This section demonstrates how to test and preview the Fleet Management RAP appli
 
 📸 Example:
 
-![Service Binding UI](src/assets/service_binding.png)
+![Service Binding](https://raw.githubusercontent.com/iAnkitSinghK/fleet-management-system-abap-rap-v1/main/src/assets/service_binding.png)
 
 ---
 
@@ -26,6 +26,8 @@ This section demonstrates how to test and preview the Fleet Management RAP appli
   - Brand, Model  
   - Cost Price, Currency  
 
+![Fleet (Vehicle) List](https://raw.githubusercontent.com/iAnkitSinghK/fleet-management-system-abap-rap-v1/main/src/assets/fleet_vehicle_list.png)
+
 👉 These columns are shown because of the `@UI.lineItem` annotations defined in the metadata extensions.
 
 ---
@@ -38,9 +40,13 @@ This section demonstrates how to test and preview the Fleet Management RAP appli
   - Purchase Date, Cost Price, Currency  
   - Fuel Type, Capacity, Unit, Plant  
 
+![Fleet (Vehicle) Details](https://raw.githubusercontent.com/iAnkitSinghK/fleet-management-system-abap-rap-v1/main/src/assets/fleet_vehicle_details.png)
+
 - **Facets** group the related child entities:  
   - **Trips** (association to ZAKS_P_CDS_TRIP)  
   - **Maintenance** (association to ZAKS_P_CDS_MAINTENANCE)  
+
+![Fleet (Trip & Maintenance) List](https://raw.githubusercontent.com/iAnkitSinghK/fleet-management-system-abap-rap-v1/main/src/assets/fleet_trip_maintenance_list.png)
 
 📌 Thanks to `@UI.facet` annotations, these appear as tabs/sections.
 
@@ -52,6 +58,8 @@ This section demonstrates how to test and preview the Fleet Management RAP appli
 - Fields like Trip ID, Driver ID, Origin, Destination, Distance, Trip Cost, and Cargo Type are displayed.  
 - Line items are controlled by `@UI.lineItem` annotations in the Trip metadata extension.
 
+![Fleet (Trip Facet) Details](https://raw.githubusercontent.com/iAnkitSinghK/fleet-management-system-abap-rap-v1/main/src/assets/fleet_trip_details.png)
+
 ---
 
 ## 5️⃣ Child Entity – Maintenance
@@ -59,6 +67,8 @@ This section demonstrates how to test and preview the Fleet Management RAP appli
 - Inside the **Maintenance facet**, you can view all maintenance records of the vehicle.  
 - Columns include Service Date, Service Type, Workshop Name, Service Cost, Currency, Odometer Reading, etc.  
 - This information comes from the `@UI.lineItem` annotations in the Maintenance metadata extension.
+
+![Fleet (Maintenance Facet) Details](https://raw.githubusercontent.com/iAnkitSinghK/fleet-management-system-abap-rap-v1/main/src/assets/fleet_maintenance_details.png)
 
 ---
 
