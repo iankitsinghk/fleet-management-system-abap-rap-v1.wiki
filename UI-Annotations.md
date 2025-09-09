@@ -310,3 +310,7 @@ With these metadata extensions, your RAP Business Objects are fully prepared for
 
 ---
 ```
+
+---
+
+👉 Next: [⚙️ Behavior Definitions](https://github.com/iankitsinghk/fleet-management-system-abap-rap-v1/wiki/Behavior-Definitions)
