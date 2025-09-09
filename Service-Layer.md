@@ -67,3 +67,5 @@ Once the service is published, the following entity sets and associations are av
 With this setup, your Fleet Management System is ready for seamless consumption by SAP Fiori Elements and external clients via OData!
 
 ---
+
+👉 Next: [🖥️ Demo Walkthrough](https://github.com/iankitsinghk/fleet-management-system-abap-rap-v1/wiki/Demo-Walkthrough)
