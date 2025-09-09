@@ -11,11 +11,13 @@ This Wiki provides **step-by-step documentation** — from project setup to tech
 ## ✨ Highlights
 
 - 📂 **Custom Tables** for vehicles, trips, and maintenance  
+- 🧩 **Domains & Data Elements** for type safety and reuse
+- 🛠️ **Utility Classes** to populate demo/test data   
 - 📊 **CDS Views** with computed fields (dynamic trip cost calculation)  
 - ⚙️ **RAP Behavior Definitions** in managed scenario  
 - 🎨 **UI Annotations** for a rich Fiori-based experience  
-- 🌐 **OData Service Exposure** for frontend & external consumers  
-- 🛠️ **End-to-End Walkthrough** with screenshots  
+- 🌐 **OData Service Exposure** for frontend & external consumers   
+- 🚀 **End-to-End Walkthrough** with screenshots  
 
 ---
 
@@ -24,13 +26,14 @@ This Wiki provides **step-by-step documentation** — from project setup to tech
 1. [⚙️ Project Setup](./Project-Setup)  
 2. [🧩 Domains & Data Elements](./Domains-&-Data-Elements)  
 3. [🗄️ Database Tables](./Database-Tables)  
-4. [📊 CDS Views](./CDS-Views)  
-5. [⚙️ Behavior Definitions](./Behavior-Definitions)  
-6. [📐 Projection Layer](./Projection-Layer)  
-7. [🎨 UI Annotations](./UI-Annotations)  
-8. [🌐 Service Layer](./Service-Layer)  
-9. [🖥️ Demo Walkthrough](./Demo-Walkthrough)  
-10. [🚀 Planned Enhancements](./Planned-Enhancements)  
+4. [🛠️ Utility Classes (Data Initialization)](./Utility-Classes) 
+5. [📊 CDS Views](./CDS-Views)  
+6. [⚙️ Behavior Definitions](./Behavior-Definitions)  
+7. [📐 Projection Layer](./Projection-Layer)  
+8. [🎨 UI Annotations](./UI-Annotations)  
+9. [🌐 Service Layer](./Service-Layer)  
+10. [🖥️ Demo Walkthrough](./Demo-Walkthrough)  
+11. [🚀 Planned Enhancements](./Planned-Enhancements)  
 
 ---
 
@@ -39,8 +42,8 @@ This Wiki provides **step-by-step documentation** — from project setup to tech
 👉 If you're new to RAP, start with [⚙️ Project Setup](./Project-Setup) and then follow the pages in sequence.  
 
 For quick navigation, you can also jump directly to:  
-- [Demo Walkthrough](./Demo-Walkthrough) to see the app in action  
-- [Service Layer](./Service-Layer) to learn how OData APIs are exposed  
+- [🖥️ Demo Walkthrough](./Demo-Walkthrough) to see the app in action  
+- [🌐 Service Layer](./Service-Layer) to learn how OData APIs are exposed  
 
 ---
 
