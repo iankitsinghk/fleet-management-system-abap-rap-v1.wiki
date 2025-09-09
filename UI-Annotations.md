@@ -309,8 +309,5 @@ annotate view ZAKS_P_CDS_MAINTENANCE with
 With these metadata extensions, your RAP Business Objects are fully prepared for automatic, best-practice SAP Fiori Elements UI generation.
 
 ---
-```
-
----
 
 👉 Next: [⚙️ Behavior Definitions](https://github.com/iankitsinghk/fleet-management-system-abap-rap-v1/wiki/Behavior-Definitions)
