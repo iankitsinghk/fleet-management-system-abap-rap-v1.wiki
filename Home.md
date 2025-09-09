@@ -1,11 +1,12 @@
 # 🚚 Fleet Management System (ABAP RAP Version 1)
 
-Welcome to the documentation for the **Fleet Management System**, a full-stack ABAP RAP application designed to manage vehicles, trips, and maintenance efficiently.  
+Welcome to the **Fleet Management System (ABAP RAP v1)** Wiki!  
 
-This Wiki contains a **step-by-step walkthrough** of the project: from database tables to Fiori UI.  
+This Wiki provides a **step-by-step documentation** of the project, explaining its architecture, design, and implementation details.  
 
-## 📖 Documentation Sections
+## 📖 Contents
 - [Project Setup](./Project-Setup)  
+- [Domains & Data Elements](./Domains-&-Data-Elements)  
 - [Database Tables](./Database-Tables)  
 - [CDS Views](./CDS-Views)  
 - [Behavior Definitions](./Behavior-Definitions)  
@@ -14,5 +15,3 @@ This Wiki contains a **step-by-step walkthrough** of the project: from database 
 - [Service Layer](./Service-Layer)  
 - [Demo Walkthrough](./Demo-Walkthrough)  
 - [Planned Enhancements](./Planned-Enhancements)  
-
----
